@@ -38,11 +38,8 @@ Issue a certificate for LDAPS
 <br />
 <br />
 
-Kerberos encryption configuration
-<br />
-<br />
-Security objective: Demonstrates awareness of cryptographic protection for Kerberos tickets.
-<img src="https://i.imgur.com/YiOfVTD.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Verify that port 636 is listening
+<img src="https://i.imgur.com/b9znN6G.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 
