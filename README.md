@@ -25,19 +25,16 @@ Installation of AD DC.
 <img src="https://i.imgur.com/DTc0TQU.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-DNS Kerberos SRV records
+
 <br />
 <br />
-Security objective: Demonstrates that domain clients can discover Kerberos services through DNS.
-<img src="https://i.imgur.com/6OyixJL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Configuration of the Certificate Authority using the hash algorithm for signing certificates issued by this CA.
+<img src="https://i.imgur.com/Ana7ASi.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 
-Kerberos Group Policy
-<br />
-<br />
-Security objective: Demonstrates centralized authentication policy management.
-<img src="https://i.imgur.com/N2y6i84.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Issue a certificate for LDAPS
+<img src="https://i.imgur.com/hTmNGjJ.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 
