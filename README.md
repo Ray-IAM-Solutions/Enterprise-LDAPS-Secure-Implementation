@@ -43,11 +43,11 @@ Verify that port 636 is listening
 <br />
 <br />
 
-Service Principal Names (SPNs)
-<br />
-<br />
-Security objective: Demonstrates service identity registration for Kerberos authentication.
-<img src="https://i.imgur.com/P0L9TPl.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Restricting the remote IP addresses
+
+This means computers outside your permitted network cannot connect to your Domain Controller through TCP port 636 (LDAPS).
+
+<img src="https://i.imgur.com/06586Dt.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 
