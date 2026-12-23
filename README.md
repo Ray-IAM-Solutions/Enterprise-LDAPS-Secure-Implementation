@@ -51,20 +51,10 @@ This means computers outside your permitted network cannot connect to your Domai
 <br />
 <br />
 
-Kerberos Ticket Granting Ticket (TGT)
-<br />
-<br />
-Security objective: Demonstrates service-level Kerberos authentication
-<img src="https://i.imgur.com/Bq8eAQO.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Configuration verification
 <br />
 <br />
 
-Kerberos authentication events
+<img src="https://i.imgur.com/TNXPaIF.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Security objective: Demonstrates authentication monitoring and auditing.
-<img src="https://i.imgur.com/BKsOVMP.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-
-
